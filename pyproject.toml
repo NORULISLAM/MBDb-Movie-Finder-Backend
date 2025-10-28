@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "movies-backend"
+version = "0.1.0"
+description = "A production-grade Movies API built with FastAPI and PostgreSQL"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi",
+  "uvicorn[standard]",
+  "httpx",
+  "SQLAlchemy>=2",
+  "alembic",
+  "psycopg[binary]",
+  "pydantic-settings",
+  "pyjwt",
+  "passlib[bcrypt]",
+  "python-multipart",
+  "pytest",
+  "pytest-asyncio",
+  "email-validator",
+]
+
+[tool.setuptools]
+packages = ["app"]        
+include-package-data = true
